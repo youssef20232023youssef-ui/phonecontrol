@@ -1,0 +1,17 @@
+idle -> thinking, working, typing, observing, greeting, dragging, hiding_left, hiding_right, sleeping, copying, pasting
+thinking -> working, idle
+working -> typing, observing, success, error, idle
+greeting -> idle
+sleeping -> greeting, idle
+dragging -> idle
+hiding_left -> revealing_left
+hiding_right -> revealing_right
+revealing_left -> idle
+revealing_right -> idle
+typing -> idle, success, error
+copying -> idle, pasting
+pasting -> idle
+observing -> thinking, idle
+success -> idle
+error -> idle
+All character clips start/end at the same rest pose (same anchor/scale) except sleeping (sleep pose) and hiding/revealing (edge-hidden pose).

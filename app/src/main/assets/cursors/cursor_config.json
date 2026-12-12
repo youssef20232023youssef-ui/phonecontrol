@@ -1,0 +1,23 @@
+{
+ "mouse": {
+  "file": "mouse.png",
+  "width": 174,
+  "height": 256,
+  "hotspot_x": 0.0115,
+  "hotspot_y": 0.0039
+ },
+ "hand": {
+  "file": "hand.png",
+  "width": 233,
+  "height": 256,
+  "hotspot_x": 0.3866,
+  "hotspot_y": 0.0
+ },
+ "keyboard": {
+  "file": "keyboard.png",
+  "width": 256,
+  "height": 120,
+  "hotspot_x": 0.5,
+  "hotspot_y": 0.5
+ }
+}

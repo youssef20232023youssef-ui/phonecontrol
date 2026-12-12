@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<style>
+  @font-face { font-family: "PCFont"; src: local("Cairo"), url("/assets/fonts/Cairo.ttf"); font-display: swap; }
+  html, body { margin: 0; padding: 0; background: transparent; overflow: hidden; width: 100%; height: 100%; }
+  #stage { position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; }
+  video { position: absolute; left: 0; top: 0; transform-origin: 0 0; background: transparent; pointer-events: none; }
+  .cv { width: 640px; height: 640px; opacity: 0; }
+  .fx { width: 640px; height: 640px; }
+  #bub { position: absolute; width: 960px; height: 480px; transform-origin: 0 0; display: none; }
+  #bub video { width: 960px; height: 480px; opacity: 0; }
+  #txtbox { position: absolute; display: flex; align-items: center; justify-content: center; text-align: center;
+            font-family: "PCFont", "Noto Sans Arabic", "Noto Sans", sans-serif; font-weight: 700; color: #14161f;
+            line-height: 1.2; overflow: hidden; word-break: break-word; }
+  #testbg { position: absolute; inset: 0; display: none; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="testbg"></div>
+  <div id="chars"></div>
+  <div id="fxs"></div>
+  <div id="bub"><div id="bvids"></div><div id="txtbox"><span id="txt"></span></div></div>
+</div>
+<script src="player.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+# Security
+- Server binds 127.0.0.1 only; reachable externally solely via the Quick Tunnel.
+- Auth = 32-byte random token in the URL path (or Bearer). Constant-time compare; 404 without hints; 10 wrong tries/min/IP → 429. Rotate in Settings (invalidates sessions). Token is never written to the log.
+- `clientInfo.name` is **self-reported and spoofable**: it is used for display/grouping only. Real protection = secret URL + owner approval (first-contact dialog, per-client per-category Allow/Ask/Deny, 30 s auto-deny).
+- Sensitive actions always ask (even on Allow): labels like pay/buy/delete/send/transfer/allow/install (EN+AR) under the tapped element, permission-controller/installer/wallet packages, password fields, `power`, fs outside workspace, fs_delete, shell_exec.
+- Passwords/OTP-looking text are redacted ("•••") in bubbles and logs; password nodes are masked in get_ui_tree; FLAG_SECURE windows are not capturable by Android.
+- Overlay robot/mouse are hidden during screenshots so the AI doesn't see itself.
+- Rate limit 10 actions/s/client; optional max session length (default 120 min) with a 2-minute warning.
+- Files: workspace-only by default (canonical-path check blocks `..` and symlink escapes, 1–2 MB limits).
+- Instant stop: notification action, robot long-press menu, main button; tunnel loss → retry 3× then stop all.
+- Not done: certificate pinning, per-tool allow lists, audit export.

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#1E2030</color>
+    <color name="surface">#2C2F3E</color>
+    <color name="accent">#2FD5FD</color>
+    <color name="robot_cyan">#00E0E0</color>
+</resources>

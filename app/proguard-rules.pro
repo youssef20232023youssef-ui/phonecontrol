@@ -1,0 +1,19 @@
+-keep class com.phonecontrol.control.ShellUserService { *; }
+-keep class com.phonecontrol.control.IShellService { *; }
+-keep class com.phonecontrol.control.IShellService$* { *; }
+-keepclassmembers class com.phonecontrol.robot.RobotBridge { @android.webkit.JavascriptInterface <methods>; }
+-keep class io.ktor.** { *; }
+-dontwarn io.ktor.**
+-dontwarn org.slf4j.**
+-dontwarn java.lang.management.**
+-dontwarn org.bouncycastle.**
+-keep class org.bouncycastle.** { *; }
+-keep class io.github.muntashirakon.adb.** { *; }
+-keep class com.github.muntashirakon.** { *; }
+-dontwarn io.github.muntashirakon.**
+-keep class rikka.shizuku.** { *; }
+-keep class org.conscrypt.** { *; }
+-dontwarn org.conscrypt.**
+-keep class kotlinx.serialization.** { *; }
+-dontwarn kotlinx.serialization.**
+-keep class org.lsposed.hiddenapibypass.** { *; }

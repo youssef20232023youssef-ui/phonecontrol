@@ -1,0 +1,1 @@
+WebM VP9 + alpha (yuva420p), 60 FPS, 240 frames (4s). Character canvas 640x640, bubble canvas 960x480. No text anywhere. Effects separate transparent loops. Bubbles empty; tail_left variants use the second reference.

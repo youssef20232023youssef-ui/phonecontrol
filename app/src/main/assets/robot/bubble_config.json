@@ -1,0 +1,48 @@
+{
+ "character_canvas": [
+  640,
+  640
+ ],
+ "bubble_canvas": [
+  960,
+  480
+ ],
+ "character_anchor": [
+  320,
+  575
+ ],
+ "right": {
+  "tail_tip": [
+   833,
+   428
+  ],
+  "text_rect": [
+   141,
+   157,
+   834,
+   307
+  ]
+ },
+ "left": {
+  "tail_tip": [
+   138,
+   427
+  ],
+  "text_rect": [
+   131,
+   147,
+   899,
+   312
+  ]
+ },
+ "robot_head": [
+  316,
+  134
+ ],
+ "robot_bbox": [
+  140,
+  134,
+  493,
+  575
+ ]
+}

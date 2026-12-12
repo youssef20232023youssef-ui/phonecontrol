@@ -1,0 +1,6 @@
+build_tmp/
+.gradle/
+build/
+local.properties
+*.jks
+app/src/main/jniLibs/

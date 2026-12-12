@@ -1,0 +1,12 @@
+Phone Control — third-party components
+- cloudflared (Cloudflare) — Apache-2.0 — https://github.com/cloudflare/cloudflared (built from source in CI; android_dns.go patch added)
+- Shizuku API (RikkaApps) — Apache-2.0
+- libadb-android (MuntashirAkon) — see its repository for the current license terms (GPL-3.0/Apache-2.0 dual); REVIEW before distributing publicly
+- Ktor (JetBrains) — Apache-2.0
+- Conscrypt (Google) — Apache-2.0
+- BouncyCastle — MIT-style license
+- ZXing — Apache-2.0
+- AndroidX / Jetpack Compose — Apache-2.0
+- hiddenapibypass (LSPosed) — Apache-2.0
+Robot, speech bubbles, cursors and app icon: supplied by the project owner (asset.zip).
+Cairo font (OFL) is downloaded in CI when available.
