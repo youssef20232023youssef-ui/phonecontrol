@@ -53,7 +53,17 @@ android {
 
     packaging {
         jniLibs { useLegacyPackaging = true }   // libcloudflared.so must be extracted to nativeLibraryDir to be executable
-        resources.excludes += setOf("/META-INF/{AL2.0,LGPL2.1}", "META-INF/INDEX.LIST", "META-INF/io.netty.versions.properties", "META-INF/DEPENDENCIES")
+        resources.excludes += setOf(
+            "/META-INF/{AL2.0,LGPL2.1}",
+            "META-INF/INDEX.LIST",
+            "META-INF/io.netty.versions.properties",
+            "META-INF/DEPENDENCIES",
+            // BouncyCastle jars (bcprov/bcpkix/bcutil) all ship these, which collide in mergeReleaseJavaResource.
+            "META-INF/versions/9/OSGI-INF/MANIFEST.MF",
+            "META-INF/versions/**/OSGI-INF/**",
+            "META-INF/versions/**/module-info.class",
+            "META-INF/*.SF", "META-INF/*.DSA", "META-INF/*.RSA",
+        )
     }
     androidResources { noCompress += listOf("webm", "mp4") }
 
