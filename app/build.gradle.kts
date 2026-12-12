@@ -68,6 +68,12 @@ android {
     lint { abortOnError = false }
 }
 
+// libadb-android pulls org.bouncycastle:bcprov-jdk15to18, whose classes collide with the
+// bcprov-jdk18on we ship (duplicate class error in checkReleaseDuplicateClasses).
+configurations.all {
+    exclude(group = "org.bouncycastle", module = "bcprov-jdk15to18")
+}
+
 dependencies {
     implementation(libs.androidx.core)
     implementation(libs.androidx.appcompat)
